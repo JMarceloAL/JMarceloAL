@@ -2,7 +2,7 @@
 
 <p align="center">
   Dev de Brasília, estudante de <b>Sistemas de Informação</b>.<br/>
-  Gosto de construir coisas que rodam de verdade: apps mobile, servidores, automações com IA e ferramentas para o meu próprio servidor doméstico.
+  Gosto de construir coisas que rodam de verdade: apps mobile, servidores, automações com IA e painéis de administração de sistemas.
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Atendimento automático no WhatsApp com IA, pronto para instalar numa empresa. R
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![WhatsApp](https://img.shields.io/badge/Evolution_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 
 #### [🖥️ NervOS](https://github.com/JMarceloAL/NervOS)
-Painel web para administrar um servidor doméstico: containers Docker, loja de apps, projetos locais, processos, arquivos, tarefas agendadas e usuários com perfis de permissão. Versão para Windows pronta e versão Linux em testes.
+Painel web para administrar um servidor: containers Docker, loja de apps, projetos locais, processos, arquivos, tarefas agendadas e usuários com perfis de permissão. Versão para Windows pronta e versão Linux em testes.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
